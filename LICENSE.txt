@@ -1,0 +1,14 @@
+Aardvark Mono
+Copyright (c) 2026 Aardvarkland contributors. All rights reserved.
+
+You may download and make the copies reasonably necessary to install, back up
+and use the font locally for personal, non-commercial use. You may view and
+build the published font source locally for the same purpose. You may share
+links to the official project and its downloads.
+
+Except as permitted by applicable law or expressly licensed, copying beyond
+these permissions, redistribution, sale, public deployment and creation of
+derivative works require prior written permission from the applicable rights
+holder. This notice does not limit mandatory rights under applicable law,
+rights already granted under prior licenses or permissions applicable to
+public content under the GitHub Terms of Service.
