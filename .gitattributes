@@ -1,0 +1,3 @@
+# Source and build configuration (GitHub Linguist).
+*.py linguist-language=Python linguist-detectable -linguist-documentation
+*.rs linguist-language=Rust linguist-detectable -linguist-documentation
